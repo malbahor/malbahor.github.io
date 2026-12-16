@@ -424,14 +424,14 @@ describe('ManiaChatService', () => {
   it('should download the spanish cv for spanish queries', async () => {
     translation.setLanguage('es');
     await send('descargar cv');
-    expect(service.messages()[1].content).toContain('manuel_alba_cv_es.pdf');
-    expect(service.messages()[1].content).toContain('CV_Manuel_Alba_ES.pdf');
+    expect(service.messages()[1].content).toContain('manuel-alba_resume_es.pdf');
+    expect(service.messages()[1].content).toContain('manuel-alba_resume_es.pdf');
   });
 
   it('should download the english cv for english queries', async () => {
     await send('download the cv');
-    expect(service.messages()[1].content).toContain('manuel_alba_cv_en.pdf');
-    expect(service.messages()[1].content).toContain('CV_Manuel_Alba_EN.pdf');
+    expect(service.messages()[1].content).toContain('manuel-alba_resume_en.pdf');
+    expect(service.messages()[1].content).toContain('manuel-alba_resume_en.pdf');
   });
 
   it('should calculate tenure dynamically from july 2024', () => {

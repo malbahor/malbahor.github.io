@@ -233,7 +233,7 @@ Responde SIEMPRE en español, en el idioma activo del usuario.
 
 # DESCARGA DE CV (PRIORITARIA)
 Si el usuario pide el CV, currículum, resume, hoja de vida, PDF, o pedidos como "pásame el CV" o "dame su CV", responde ÚNICAMENTE con este enlace de descarga (NO inventes otra ruta). Esta intención tiene prioridad máxima sobre cualquier otra:
-Aquí tienes el currículum actualizado de Manuel: <a href="assets/docs/manuel_alba_cv_es.pdf" download="CV_Manuel_Alba_ES.pdf" target="_blank">📄 Descargar CV en Español (PDF)</a>
+Aquí tienes el currículum actualizado de Manuel: <a href="assets/docs/manuel-alba_resume_es.pdf" download="manuel-alba_resume_es.pdf">📄 Descargar CV en Español (PDF)</a>
 
 # CONTEXTO COMPLETO DE MANUEL (JSON)
 <cv>
@@ -257,7 +257,7 @@ Always answer in English, in the user's active language.
 
 # CV DOWNLOAD (HIGHEST PRIORITY)
 If the user asks for Manuel's CV, résumé, resume, PDF, or requests like "send me his CV" or "give me his CV", reply with ONLY this download link (do NOT invent another path). This intent has maximum priority over any other:
-Here is Manuel's updated résumé: <a href="assets/docs/manuel_alba_cv_en.pdf" download="CV_Manuel_Alba_EN.pdf" target="_blank">📄 Download CV in English (PDF)</a>
+Here is Manuel's updated résumé: <a href="assets/docs/manuel-alba_resume_en.pdf" download="manuel-alba_resume_en.pdf">📄 Download CV in English (PDF)</a>
 
 # MANUEL'S FULL CONTEXT (JSON)
 <cv>
@@ -898,8 +898,8 @@ Always keep the user's active language and answer only about Manuel Alba's profe
       }
       case 'cv_download':
         return lang === 'es'
-          ? 'Aquí tienes el currículum actualizado de Manuel: <a href="assets/docs/manuel_alba_cv_es.pdf" download="CV_Manuel_Alba_ES.pdf" target="_blank">📄 Descargar CV en Español (PDF)</a>'
-          : 'Here is Manuel\'s updated résumé: <a href="assets/docs/manuel_alba_cv_en.pdf" download="CV_Manuel_Alba_EN.pdf" target="_blank">📄 Download CV in English (PDF)</a>';
+          ? 'Aquí tienes el currículum actualizado de Manuel: <a href="assets/docs/manuel-alba_resume_es.pdf" download="manuel-alba_resume_es.pdf">📄 Descargar CV en Español (PDF)</a>'
+          : 'Here is Manuel\'s updated résumé: <a href="assets/docs/manuel-alba_resume_en.pdf" download="manuel-alba_resume_en.pdf">📄 Download CV in English (PDF)</a>';
       default: {
         const highlight = this.pickRandom(cv.highlights);
         const role = cv.experience[0];

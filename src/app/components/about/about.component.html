@@ -51,13 +51,13 @@
         <div class="space-y-3">
           @for (cert of data().education.certifications; track cert.name) {
             <a
-              [href]="cert.url || '#'"
-              [target]="cert.url ? '_blank' : null"
+              [href]="cert.file || '#'"
+              [download]="cert.file || null"
               rel="noopener noreferrer"
               class="flex items-start gap-3 p-3 rounded-xl bg-slate-950/50 border border-slate-800/50 hover:border-cyan-500/40 transition-colors"
             >
               <span class="text-base">🏅</span>
-              <span class="text-xs font-semibold text-slate-200 group-hover:text-cyan-300" [class.underline]="!!cert.url" [class.decoration-cyan-500]="!!cert.url">
+              <span class="text-xs font-semibold text-slate-200">
                 {{ cert.name }}
               </span>
             </a>

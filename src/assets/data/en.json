@@ -10,7 +10,7 @@
   },
   "education": {
     "title": "Education & Languages",
-    "certifications": [{ "name": "Official Angular Certification (Level 2)", "url": "https://interstate21.com/certificate/?code=5E09LYX" }],
+    "certifications": [{ "name": "Official Angular Certification (Level 2)", "file": "assets/docs/5E09LYX.pdf" }],
     "degrees": [{ "name": "Higher Degree in Web Application Development", "institution": "ADA ITS Seville", "period": "2018 - 2020" }],
     "languages": [
       { "name": "Spanish", "level": "Native" },

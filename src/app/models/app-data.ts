@@ -161,7 +161,7 @@ export interface ProfileData {
 
 export interface EducationData {
   title: string;
-  certifications: { name: string; url?: string }[];
+  certifications: { name: string; file?: string }[];
   degrees: { name: string; institution: string; period: string }[];
   languages: { name: string; level: string }[];
 }

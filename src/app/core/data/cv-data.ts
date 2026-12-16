@@ -32,7 +32,7 @@ export interface CvEducation {
 
 export interface CvCertification {
   name: Localized;
-  url: string;
+  file: string;
 }
 
 export interface CvHobby {
@@ -231,7 +231,7 @@ export const MANUEL_CV_DATA: CvData = {
   certifications: [
     {
       name: { es: 'Certificación Oficial de Angular (Nivel 2)', en: 'Official Angular Certification (Level 2)' },
-      url: 'https://interstate21.com/certificate/?code=5E09LYX'
+      file: 'assets/docs/5E09LYX.pdf'
     }
   ],
   birthDate: '1999-04-23',

@@ -10,7 +10,7 @@
   },
   "education": {
     "title": "Educación e Idiomas",
-    "certifications": [{ "name": "Certificación Oficial de Angular (Nivel 2)", "url": "https://interstate21.com/certificate/?code=5E09LYX" }],
+    "certifications": [{ "name": "Certificación Oficial de Angular (Nivel 2)", "file": "assets/docs/5E09LYX.pdf" }],
     "degrees": [{ "name": "Grado Superior en Desarrollo de Aplicaciones Web", "institution": "ADA ITS Sevilla", "period": "2018 - 2020" }],
     "languages": [
       { "name": "Español", "level": "Nativo" },
