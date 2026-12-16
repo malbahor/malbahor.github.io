@@ -6,11 +6,11 @@
     "email": "mahx007@gmail.com",
     "phone": "+34 662 919 002",
     "linkedin": "https://linkedin.com/in/manuel-alba-hornillo",
-    "summary": "Senior Frontend Engineer focused on scalable web architecture for demanding sectors such as finance and insurance. Specialized in Angular, TypeScript and RxJS, integrating Artificial Intelligence tools to accelerate development, optimize code quality and build robust interfaces."
+    "summary": "6+ years of experience developing enterprise web applications for the finance, public sector, and transport industries. Specialized in Angular and TypeScript, with experience in modular frontend architecture, REST API integration, technology migrations, automated testing, and performance optimization. I work with technical autonomy on complex applications, collaborating with software architects, backend teams, and clients. I integrate AI tools, especially Claude Code, into my daily workflow to analyze code, solve problems, tackle refactorizations, and improve productivity, always maintaining technical review and validation of changes."
   },
   "education": {
     "title": "Education & Languages",
-    "certifications": [{ "name": "Official Angular Certification (Level 2)", "file": "assets/docs/5E09LYX.pdf" }],
+    "certifications": [{ "name": "Official Angular Certification (Level 2)", "file": "assets/docs/Manuel_Alba_Hornillo_Angular_Level_2_Certification.pdf" }],
     "degrees": [{ "name": "Higher Degree in Web Application Development", "institution": "ADA ITS Seville", "period": "2018 - 2020" }],
     "languages": [
       { "name": "Spanish", "level": "Native" },
@@ -36,7 +36,7 @@
     "titleLine1": "Manuel Alba Hornillo,",
     "titleHighlight": "Senior Frontend",
     "titleLine2": "Engineer.",
-    "description": "Senior Frontend Engineer focused on scalable web architecture for demanding sectors such as finance and insurance. Specialized in Angular, TypeScript and RxJS, integrating Artificial Intelligence tools to accelerate development, optimize code quality and build robust interfaces.",
+    "description": "6+ years of experience developing enterprise web applications for the finance, public sector, and transport industries. Specialized in Angular and TypeScript, with experience in modular frontend architecture, REST API integration, technology migrations, automated testing, and performance optimization. I work with technical autonomy on complex applications, collaborating with software architects, backend teams, and clients. I integrate AI tools, especially Claude Code, into my daily workflow to analyze code, solve problems, tackle refactorizations, and improve productivity, always maintaining technical review and validation of changes.",
     "ctaProjects": "View Projects",
     "ctaContact": "Contact Me",
     "techLabel": "Tech Core:",
@@ -66,35 +66,48 @@
     "tags": ["#Angular", "#TypeScript", "#RxJS", "#CleanArchitecture"],
     "skillCategories": [
       {
-        "title": "Frontend",
+        "title": "Frontend Development",
+        "icon": "code",
         "skills": [
-          { "name": "Angular", "level": "Expert", "icon": "🅰️" },
-          { "name": "TypeScript", "level": "Expert", "icon": "🔷" },
-          { "name": "HTML5 & CSS/SCSS", "level": "Expert", "icon": "🎨" },
-          { "name": "RxJS", "level": "Advanced", "icon": "🔁" },
-          { "name": "Tailwind CSS", "level": "Advanced", "icon": "🌊" },
-          { "name": "JavaScript", "level": "Expert", "icon": "🟨" },
-          { "name": "Ionic", "level": "Advanced", "icon": "📱" },
-          { "name": "Storybook", "level": "Advanced", "icon": "📚" }
+          { "name": "Angular", "description": "Enterprise frontend framework used to build and maintain financial accounting and treasury applications. Includes migration of two production apps to Angular 22." },
+          { "name": "TypeScript", "description": "Typed superset of JavaScript used across frontend development for type safety and maintainable code." },
+          { "name": "JavaScript", "description": "Core language for web interactivity, used alongside TypeScript in enterprise applications." },
+          { "name": "RxJS", "description": "Reactive extensions for handling asynchronous data streams and event-based programming." },
+          { "name": "Angular Signals", "description": "Reactivity primitive for fine-grained change detection and state management in Angular applications." },
+          { "name": "Ionic", "description": "Framework for building hybrid mobile applications with web technologies." }
         ]
       },
       {
-        "title": "Testing & DevOps",
+        "title": "Frontend Architecture",
+        "icon": "layers",
         "skills": [
-          { "name": "Git & Bitbucket", "level": "Expert", "icon": "🔀" },
-          { "name": "Jest", "level": "Advanced", "icon": "🧪" },
-          { "name": "Jenkins & CI/CD", "level": "Advanced", "icon": "🚀" },
-          { "name": "Azure DevOps", "level": "Intermediate", "icon": "☁️" },
-          { "name": "Jasmine & Karma", "level": "Advanced", "icon": "⚙️" }
+          { "name": "Modular Architecture", "description": "Scalable module design for enterprise financial applications." },
+          { "name": "Reusable Components", "description": "Shared UI component library documented with Storybook, applied to responsive web and mobile products." },
+          { "name": "Standalone Components", "description": "Angular standalone components for simplified module architecture." },
+          { "name": "State Management", "description": "Application state handling using Angular Signals and NgRx." },
+          { "name": "NgRx", "description": "Reactive state management library for Angular applications." }
         ]
       },
       {
-        "title": "Backend & DB",
+        "title": "Engineering & Quality",
+        "icon": "shield-check",
         "skills": [
-          { "name": "REST APIs & Postman", "level": "Advanced", "icon": "🔌" },
-          { "name": "Java", "level": "Intermediate", "icon": "☕" },
-          { "name": "MySQL", "level": "Intermediate", "icon": "🐬" },
-          { "name": "MongoDB", "level": "Intermediate", "icon": "🍃" }
+          { "name": "Performance Optimization", "description": "Improvements to Excel export and rendering for applications handling millions of records." },
+          { "name": "Change Detection", "description": "ChangeDetectionStrategy.OnPush and other rendering optimizations." },
+          { "name": "Automated Testing", "description": "Migration from Jasmine to Jest with unit tests, mocks, and spies." },
+          { "name": "Jest", "description": "JavaScript testing framework for unit tests with coverage and CI integration." },
+          { "name": "Responsive Design", "description": "Interfaces that adapt to desktop, tablet, and mobile viewports." }
+        ]
+      },
+      {
+        "title": "Integration & Development Tools",
+        "icon": "link",
+        "skills": [
+          { "name": "REST APIs", "description": "Integration with backend services through REST APIs." },
+          { "name": "IFrame Integration", "description": "Detection and UI adaptation for applications embedded in client iframes." },
+          { "name": "Storybook", "description": "Documentation and development of reusable UI components in isolation." },
+          { "name": "Git", "description": "Version control with Bitbucket for collaborative development." },
+          { "name": "CI/CD Workflows", "description": "Deployment pipelines with Jenkins for automated delivery." }
         ]
       }
     ]
@@ -109,34 +122,39 @@
         "id": "ntt-data",
         "role": "Senior Frontend Engineer",
         "company": "NTT DATA",
-        "period": "07/2024 - Present",
+        "period": "Jul 2024 - Present",
         "location": "Seville, Spain",
         "isCurrent": true,
-        "description": "Frontend architecture leadership with Angular 18 on enterprise financial applications, defining design patterns, best practices and technical guidance for the frontend team.",
+        "description": "I develop and maintain enterprise financial accounting and treasury applications using Angular and TypeScript. I am the sole frontend developer on my current project, working in coordination with the software architect and backend team, with direct communication with the client.",
         "achievements": [
-          "Technical leadership of the frontend architecture with Angular 18 on enterprise financial applications.",
-          "Definition of design patterns, best practices and technical guidance for the frontend team.",
-          "Coordination of functional and technical requirements with backend teams and the client.",
-          "Automation of deployments and CI/CD pipelines with Jenkins.",
-          "Unit test coverage with Jest and validation and integration of complex REST APIs with Postman and MongoDB."
+          "Complete migration of two production applications to Angular 22, upgrading from Angular 18 and Angular 19.",
+          "Dependency and library updates, resolution of compatibility issues, and adaptation of components, forms, Angular Signals and change detection mechanisms.",
+          "Migration of existing Jasmine test suites to Jest, including installation, configuration and adaptation of unit tests, mocks and spies.",
+          "Progressive loading and incremental rendering mechanisms for applications handling datasets containing several million records, using ChangeDetectionStrategy.OnPush and other rendering optimizations.",
+          "Improvements to Excel export performance.",
+          "Detection of whether the application runs inside an iframe, with interface adaptation depending on the execution environment, including hiding the application's own navigation when embedded in the client's environment.",
+          "Technical autonomy as the sole frontend developer on the project, participation in frontend implementation decisions, coordination with the software architect and backend team, direct communication with the client, and collaboration with distributed teams."
         ],
-        "technologies": ["Angular", "TypeScript", "RxJS", "Jenkins", "Jest", "Postman", "MongoDB"]
+        "technologies": ["Angular", "TypeScript", "RxJS", "Angular Signals", "Jest", "REST APIs"]
       },
       {
         "id": "deloitte",
         "role": "Frontend Developer",
         "company": "Deloitte",
-        "period": "09/2020 - 06/2024",
+        "period": "Sep 2020 - Jun 2024",
         "location": "Seville, Spain",
         "isCurrent": false,
-        "description": "Development and optimization of responsive web interfaces with Angular and Ionic for Public Administration, Finance and Transport, plus a centralized reusable UI component library documented with Storybook.",
+        "description": "I joined Deloitte through an internship in September 2020, moved to a Junior Developer position in January 2021 and subsequently continued as a Frontend Developer. Development of web applications using Angular, TypeScript, Ionic, JavaScript, HTML5, CSS3 and SCSS. Modular frontend architectures and reusable components. Participation in the development and maintenance of a shared component library documented with Storybook. Responsive interface implementation. Integration with backend services through REST APIs. Collaboration with backend teams working with Java and MySQL. Multidisciplinary teams and Agile methodologies.",
         "achievements": [
-          "Development and optimization of responsive web interfaces with Angular and Ionic for Public Administration, Finance and Transport.",
-          "Design, development and maintenance of a centralized reusable UI component library documented with Storybook.",
-          "Active participation in agile environments (Scrum), translating UI designs into functional code.",
-          "Full-stack support with Java and MySQL for backend feature development on improvement teams."
+          "Development of web applications using Angular, TypeScript, Ionic, JavaScript, HTML5, CSS3 and SCSS.",
+          "Modular frontend architectures and reusable components.",
+          "Participation in the development and maintenance of a shared component library documented with Storybook.",
+          "Responsive interface implementation.",
+          "Integration with backend services through REST APIs.",
+          "Collaboration with backend teams working with Java and MySQL.",
+          "Multidisciplinary teams and Agile methodologies."
         ],
-        "technologies": ["Angular", "Ionic", "Storybook", "SCSS", "Scrum", "Java", "MySQL"]
+        "technologies": ["Angular", "Ionic", "Storybook", "SCSS", "Java", "MySQL", "REST APIs"]
       }
     ]
   },
@@ -148,31 +166,51 @@
     "projectTypeLabel": "Enterprise Project / Internal",
     "projects": [
       {
-        "id": "financial-architecture",
-        "title": "Enterprise Financial App Architecture",
+        "id": "enterprise-financial-apps",
+        "title": "Enterprise Financial Applications",
         "category": "NTT DATA",
-        "description": "Frontend architecture for enterprise financial applications: scalable module design, complex REST API integration backed by MongoDB, CI/CD with Jenkins and unit testing with Jest.",
-        "tags": ["Angular", "TypeScript", "RxJS", "Jenkins", "Jest"],
+        "description": "Financial accounting and treasury platforms with complex business workflows, large data tables, filtering, forms and dashboards built with Angular and TypeScript.",
+        "tags": ["Angular", "TypeScript", "RxJS", "REST APIs"],
         "demoUrl": "",
         "githubUrl": "",
         "featured": true
       },
       {
-        "id": "design-system-storybook",
-        "title": "Design System & Storybook UI Library",
-        "category": "Deloitte",
-        "description": "Centralized library of reusable UI components documented with Storybook, applied to responsive web and mobile products with Angular and Ionic.",
-        "tags": ["Angular", "Ionic", "Storybook", "SCSS", "Tailwind"],
+        "id": "angular-modernization",
+        "title": "Angular Modernization",
+        "category": "NTT DATA",
+        "description": "Complete application migrations from Angular 18 and 19 to Angular 22, including dependency updates, compatibility resolution, and adaptation of forms, Signals and rendering mechanisms.",
+        "tags": ["Angular", "Angular Signals", "TypeScript", "Jest"],
         "demoUrl": "",
         "githubUrl": "",
         "featured": true
       },
       {
-        "id": "public-sector-transport",
-        "title": "Public Sector & Transport Web Solutions",
-        "category": "Deloitte",
-        "description": "Development, optimization and refactoring of responsive web interfaces for Public Administration and Transport, with full-stack support in Java, MySQL and REST APIs.",
-        "tags": ["Angular", "REST APIs", "Java", "MySQL"],
+        "id": "frontend-performance",
+        "title": "Frontend Performance Engineering",
+        "category": "NTT DATA",
+        "description": "Progressive loading, incremental rendering, ChangeDetectionStrategy.OnPush and Excel export performance improvements for applications handling millions of records.",
+        "tags": ["Angular", "Performance", "RxJS", "TypeScript"],
+        "demoUrl": "",
+        "githubUrl": "",
+        "featured": false
+      },
+      {
+        "id": "testing-and-ai",
+        "title": "Automated Testing & AI-Assisted Development",
+        "category": "Cross-cutting",
+        "description": "Migration from Jasmine to Jest with unit tests, mocks and spies. AI-assisted development with Claude Code, Gemini and ChatGPT for codebase analysis, debugging, refactoring and multi-file development, always with human review and validation.",
+        "tags": ["Jest", "Jasmine", "Claude Code", "AI", "Testing"],
+        "demoUrl": "",
+        "githubUrl": "",
+        "featured": false
+      },
+      {
+        "id": "ui-components-integration",
+        "title": "Reusable UI Components & Enterprise Integration",
+        "category": "Deloitte / NTT DATA",
+        "description": "Shared component libraries documented with Storybook, REST API integration, iframe detection and UI adaptation for client environments, collaboration with backend teams and software architects.",
+        "tags": ["Storybook", "Angular", "Ionic", "SCSS", "REST APIs"],
         "demoUrl": "",
         "githubUrl": "",
         "featured": false

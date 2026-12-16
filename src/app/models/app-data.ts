@@ -10,12 +10,12 @@ export interface Stat {
 
 export interface Skill {
   name: string;
-  level: string;
-  icon: string;
+  description?: string;
 }
 
 export interface SkillCategory {
   title: string;
+  icon?: string;
   skills: Skill[];
 }
 

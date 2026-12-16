@@ -6,11 +6,11 @@
     "email": "mahx007@gmail.com",
     "phone": "+34 662 919 002",
     "linkedin": "https://linkedin.com/in/manuel-alba-hornillo",
-    "summary": "Senior Frontend Engineer enfocado en arquitectura web escalable para sectores exigentes como financiero y seguros. Especializado en Angular, TypeScript y RxJS, integrando herramientas de Inteligencia Artificial para acelerar el desarrollo, optimizar la calidad del código y crear interfaces robustas."
+    "summary": "Más de seis años de experiencia desarrollando aplicaciones web empresariales para los sectores financiero, público y de transporte. Especializado en Angular y TypeScript, con experiencia en arquitectura frontend modular, integración con APIs REST, migraciones tecnológicas, testing automatizado y optimización del rendimiento. Trabajo con autonomía técnica en el desarrollo y evolución de aplicaciones complejas, colaborando con arquitectos de software, equipos backend y clientes. Integro herramientas de inteligencia artificial, especialmente Claude Code, en mi flujo habitual de desarrollo para analizar código, resolver problemas, abordar refactorizaciones y mejorar la productividad, manteniendo siempre la revisión y validación técnica de los cambios."
   },
   "education": {
     "title": "Educación e Idiomas",
-    "certifications": [{ "name": "Certificación Oficial de Angular (Nivel 2)", "file": "assets/docs/5E09LYX.pdf" }],
+    "certifications": [{ "name": "Certificación Oficial de Angular (Nivel 2)", "file": "assets/docs/Manuel_Alba_Hornillo_Angular_Level_2_Certification.pdf" }],
     "degrees": [{ "name": "Grado Superior en Desarrollo de Aplicaciones Web", "institution": "ADA ITS Sevilla", "period": "2018 - 2020" }],
     "languages": [
       { "name": "Español", "level": "Nativo" },
@@ -36,7 +36,7 @@
     "titleLine1": "Manuel Alba Hornillo,",
     "titleHighlight": "Senior Frontend",
     "titleLine2": "Engineer.",
-    "description": "Senior Frontend Engineer enfocado en arquitectura web escalable para sectores exigentes como financiero y seguros. Especializado en Angular, TypeScript y RxJS, integrando herramientas de Inteligencia Artificial para acelerar el desarrollo, optimizar la calidad del código y crear interfaces robustas.",
+    "description": "Más de seis años de experiencia desarrollando aplicaciones web empresariales para los sectores financiero, público y de transporte. Especializado en Angular y TypeScript, con experiencia en arquitectura frontend modular, integración con APIs REST, migraciones tecnológicas, testing automatizado y optimización del rendimiento. Trabajo con autonomía técnica en el desarrollo y evolución de aplicaciones complejas, colaborando con arquitectos de software, equipos backend y clientes. Integro herramientas de inteligencia artificial, especialmente Claude Code, en mi flujo habitual de desarrollo para analizar código, resolver problemas, abordar refactorizaciones y mejorar la productividad, manteniendo siempre la revisión y validación técnica de los cambios.",
     "ctaProjects": "Ver Proyectos",
     "ctaContact": "Contactar",
     "techLabel": "Stack técnico:",
@@ -66,35 +66,48 @@
     "tags": ["#Angular", "#TypeScript", "#RxJS", "#CleanArchitecture"],
     "skillCategories": [
       {
-        "title": "Frontend",
+        "title": "Desarrollo Frontend",
+        "icon": "code",
         "skills": [
-          { "name": "Angular", "level": "Experto", "icon": "🅰️" },
-          { "name": "TypeScript", "level": "Experto", "icon": "🔷" },
-          { "name": "HTML5 & CSS/SCSS", "level": "Experto", "icon": "🎨" },
-          { "name": "RxJS", "level": "Avanzado", "icon": "🔁" },
-          { "name": "Tailwind CSS", "level": "Avanzado", "icon": "🌊" },
-          { "name": "JavaScript", "level": "Experto", "icon": "🟨" },
-          { "name": "Ionic", "level": "Avanzado", "icon": "📱" },
-          { "name": "Storybook", "level": "Avanzado", "icon": "📚" }
+          { "name": "Angular", "description": "Framework frontend empresarial para construir y mantener aplicaciones de contabilidad financiera y tesorería. Incluye migración de dos apps en producción a Angular 22." },
+          { "name": "TypeScript", "description": "Superset tipado de JavaScript usado en todo el desarrollo frontend para seguridad de tipos y código mantenible." },
+          { "name": "JavaScript", "description": "Lenguaje base para interactividad web, usado junto a TypeScript en aplicaciones empresariales." },
+          { "name": "RxJS", "description": "Extensiones reactivas para manejar flujos de datos asíncronos y programación basada en eventos." },
+          { "name": "Angular Signals", "description": "Primitiva de reactividad para detección de cambios y gestión de estado en Angular." },
+          { "name": "Ionic", "description": "Framework para crear aplicaciones móviles híbridas con tecnologías web." }
         ]
       },
       {
-        "title": "Testing & DevOps",
+        "title": "Arquitectura Frontend",
+        "icon": "layers",
         "skills": [
-          { "name": "Git & Bitbucket", "level": "Experto", "icon": "🔀" },
-          { "name": "Jest", "level": "Avanzado", "icon": "🧪" },
-          { "name": "Jenkins & CI/CD", "level": "Avanzado", "icon": "🚀" },
-          { "name": "Azure DevOps", "level": "Intermedio", "icon": "☁️" },
-          { "name": "Jasmine & Karma", "level": "Avanzado", "icon": "⚙️" }
+          { "name": "Arquitectura Modular", "description": "Diseño de módulos escalables para aplicaciones financieras empresariales." },
+          { "name": "Componentes Reutilizables", "description": "Librería compartida de componentes UI documentada con Storybook, aplicada a productos web y móviles." },
+          { "name": "Componentes Standalone", "description": "Componentes standalone de Angular para arquitectura de módulos simplificada." },
+          { "name": "Gestión de Estado", "description": "Manejo del estado de la aplicación usando Angular Signals y NgRx." },
+          { "name": "NgRx", "description": "Librería reactiva de gestión de estado para aplicaciones Angular." }
         ]
       },
       {
-        "title": "Backend & DB",
+        "title": "Ingeniería y Calidad",
+        "icon": "shield-check",
         "skills": [
-          { "name": "REST APIs & Postman", "level": "Avanzado", "icon": "🔌" },
-          { "name": "Java", "level": "Intermedio", "icon": "☕" },
-          { "name": "MySQL", "level": "Intermedio", "icon": "🐬" },
-          { "name": "MongoDB", "level": "Intermedio", "icon": "🍃" }
+          { "name": "Optimización de Rendimiento", "description": "Mejoras en exportación a Excel y renderizado para aplicaciones con millones de registros." },
+          { "name": "Detección de Cambios", "description": "ChangeDetectionStrategy.OnPush y otras optimizaciones de renderizado." },
+          { "name": "Testing Automatizado", "description": "Migración de Jasmine a Jest con tests unitarios, mocks y espías." },
+          { "name": "Jest", "description": "Framework de pruebas JavaScript para tests unitarios con cobertura e integración CI." },
+          { "name": "Diseño Responsivo", "description": "Interfaces que se adaptan a escritorios, tabletas y móviles." }
+        ]
+      },
+      {
+        "title": "Integración y Herramientas de Desarrollo",
+        "icon": "link",
+        "skills": [
+          { "name": "APIs REST", "description": "Integración con servicios backend mediante APIs REST." },
+          { "name": "Integración con IFrame", "description": "Detección y adaptación de UI para aplicaciones embebidas en iframes de cliente." },
+          { "name": "Storybook", "description": "Documentación y desarrollo de componentes UI reutilizables de forma aislada." },
+          { "name": "Git", "description": "Control de versiones con Bitbucket para desarrollo colaborativo." },
+          { "name": "Flujos de CI/CD", "description": "Pipelines de despliegue con Jenkins para entrega automatizada." }
         ]
       }
     ]
@@ -112,15 +125,17 @@
         "period": "07/2024 - Presente",
         "location": "Sevilla, España",
         "isCurrent": true,
-        "description": "Liderazgo de la arquitectura frontend con Angular 18 en aplicaciones financieras enterprise, definiendo patrones de diseño, buenas prácticas y guía técnica del equipo frontend.",
+        "description": "Desarrollo y mantengo aplicaciones empresariales de contabilidad financiera y tesorería con Angular y TypeScript. Soy el único desarrollador frontend de mi proyecto actual, coordinando con el arquitecto de software y el equipo backend, con comunicación directa con el cliente.",
         "achievements": [
-          "Liderazgo técnico de la arquitectura frontend con Angular 18 en aplicaciones financieras enterprise.",
-          "Definición de patrones de diseño, buenas prácticas y guía técnica para el equipo frontend.",
-          "Coordinación de requerimientos funcionales y técnicos con equipos backend y cliente.",
-          "Automatización de despliegues y pipelines de CI/CD con Jenkins.",
-          "Cobertura de tests unitarios con Jest y validación e integración de APIs REST complejas con Postman y MongoDB."
+          "Migración completa de dos aplicaciones en producción a Angular 22, actualizando desde Angular 18 y Angular 19.",
+          "Actualización de dependencias y librerías, resolución de problemas de compatibilidad, y adaptación de componentes, formularios, Angular Signals y mecanismos de detección de cambios.",
+          "Migración de suites existentes de tests de Jasmine a Jest, incluyendo instalación, configuración y adaptación de tests unitarios, mocks y espías.",
+          "Mecanismos de carga progresiva y renderizado incremental para aplicaciones que manejan conjuntos de datos de varios millones de registros, usando ChangeDetectionStrategy.OnPush y otras optimizaciones de renderizado.",
+          "Mejoras en el rendimiento de exportación a Excel.",
+          "Detección de si la aplicación se ejecuta dentro de un iframe, con adaptación de la interfaz según el entorno de ejecución, incluyendo la ocultación de la navegación propia de la aplicación cuando está embebida en el entorno del cliente.",
+          "Autonomía técnica como único desarrollador frontend del proyecto, participación en decisiones de implementación frontend, coordinación con el arquitecto de software y el equipo backend, comunicación directa con el cliente y colaboración con equipos distribuidos."
         ],
-        "technologies": ["Angular", "TypeScript", "RxJS", "Jenkins", "Jest", "Postman", "MongoDB"]
+        "technologies": ["Angular", "TypeScript", "RxJS", "Angular Signals", "Jest", "REST APIs"]
       },
       {
         "id": "deloitte",
@@ -129,14 +144,17 @@
         "period": "09/2020 - 06/2024",
         "location": "Sevilla, España",
         "isCurrent": false,
-        "description": "Desarrollo y optimización de interfaces web responsive con Angular e Ionic para Administración Pública, Sector Financiero y Transporte, y una librería centralizada de componentes UI reutilizables documentada con Storybook.",
+        "description": "Me uní a Deloitte mediante una pasantía en septiembre de 2020, pasé a Desarrollador Junior en enero de 2021 y posteriormente continué como Desarrollador Frontend. Desarrollo de aplicaciones web con Angular, TypeScript, Ionic, JavaScript, HTML5, CSS3 y SCSS. Arquitecturas frontend modulares y componentes reutilizables. Participación en el desarrollo y mantenimiento de una librería centralizada de componentes UI documentada con Storybook. Implementación de interfaces responsivas. Integración con servicios backend mediante APIs REST. Colaboración con equipos backend que trabajan con Java y MySQL. Equipos multidisciplinarios y metodologías ágiles.",
         "achievements": [
-          "Desarrollo y optimización de interfaces web responsive con Angular e Ionic para Administración Pública, Sector Financiero y Transporte.",
-          "Diseño, desarrollo y mantenimiento de una librería centralizada de componentes UI reutilizables documentada con Storybook.",
-          "Participación activa en entornos ágiles (Scrum) traduciendo diseños UI a código funcional.",
-          "Soporte full-stack con Java y MySQL para desarrollo de funcionalidades backend en equipos de mejoras."
+          "Desarrollo de aplicaciones web con Angular, TypeScript, Ionic, JavaScript, HTML5, CSS3 y SCSS.",
+          "Arquitecturas frontend modulares y componentes reutilizables.",
+          "Participación en el desarrollo y mantenimiento de una librería centralizada de componentes UI documentada con Storybook.",
+          "Implementación de interfaces responsivas.",
+          "Integración con servicios backend mediante APIs REST.",
+          "Colaboración con equipos backend que trabajan con Java y MySQL.",
+          "Equipos multidisciplinarios y metodologías ágiles."
         ],
-        "technologies": ["Angular", "Ionic", "Storybook", "SCSS", "Scrum", "Java", "MySQL"]
+        "technologies": ["Angular", "Ionic", "Storybook", "SCSS", "Java", "MySQL", "REST APIs"]
       }
     ]
   },
@@ -148,31 +166,51 @@
     "projectTypeLabel": "Proyecto Enterprise / Interno",
     "projects": [
       {
-        "id": "financial-architecture",
-        "title": "Arquitectura de Aplicaciones Financieras Enterprise",
+        "id": "enterprise-financial-apps",
+        "title": "Aplicaciones Financieras Enterprise",
         "category": "NTT DATA",
-        "description": "Arquitectura frontend para aplicaciones financieras enterprise: diseño de módulos escalables, integración de REST APIs complejas con MongoDB, CI/CD con Jenkins y testing unitario con Jest.",
-        "tags": ["Angular", "TypeScript", "RxJS", "Jenkins", "Jest"],
+        "description": "Plataformas de contabilidad financiera y tesorería con flujos de trabajo de negocio complejos, tablas de datos grandes, filtrado, formularios y paneles desarrollados con Angular y TypeScript.",
+        "tags": ["Angular", "TypeScript", "RxJS", "APIs REST"],
         "demoUrl": "",
         "githubUrl": "",
         "featured": true
       },
       {
-        "id": "design-system-storybook",
-        "title": "Design System y Librería UI con Storybook",
-        "category": "Deloitte",
-        "description": "Librería centralizada de componentes UI reutilizables documentada con Storybook, aplicada a productos web responsive y móviles con Angular e Ionic.",
-        "tags": ["Angular", "Ionic", "Storybook", "SCSS", "Tailwind"],
+        "id": "angular-modernization",
+        "title": "Modernización de Angular",
+        "category": "NTT DATA",
+        "description": "Migraciones completas de aplicaciones de Angular 18 y 19 a Angular 22, incluyendo actualización de dependencias, resolución de problemas de compatibilidad y adaptación de formularios, Signals y mecanismos de renderizado.",
+        "tags": ["Angular", "Angular Signals", "TypeScript", "Jest"],
         "demoUrl": "",
         "githubUrl": "",
         "featured": true
       },
       {
-        "id": "public-sector-transport",
-        "title": "Soluciones Web para Sector Público y Transporte",
-        "category": "Deloitte",
-        "description": "Desarrollo, optimización y refactorización de interfaces web responsive para Administración Pública y Transporte, con apoyo full-stack en Java, MySQL y REST APIs.",
-        "tags": ["Angular", "REST APIs", "Java", "MySQL"],
+        "id": "frontend-performance",
+        "title": "Ingeniería de Rendimiento Frontend",
+        "category": "NTT DATA",
+        "description": "Carga progresiva, renderizado incremental, ChangeDetectionStrategy.OnPush y mejoras de rendimiento en exportación a Excel para aplicaciones que manejan millones de registros.",
+        "tags": ["Angular", "Rendimiento", "RxJS", "TypeScript"],
+        "demoUrl": "",
+        "githubUrl": "",
+        "featured": false
+      },
+      {
+        "id": "testing-and-ai",
+        "title": "Testing Automatizado y Desarrollo Asistido por IA",
+        "category": "Transversal",
+        "description": "Migración de Jasmine a Jest con tests unitarios, mocks y espías. Desarrollo asistido por IA con Claude Code, Gemini y ChatGPT para análisis de código, depuración, refactorización y desarrollo multifichero, siempre con revisión y validación humana.",
+        "tags": ["Jest", "Jasmine", "Claude Code", "IA", "Testing"],
+        "demoUrl": "",
+        "githubUrl": "",
+        "featured": false
+      },
+      {
+        "id": "ui-components-integration",
+        "title": "Componentes UI Reutilizables e Integración Enterprise",
+        "category": "Deloitte / NTT DATA",
+        "description": "Librerías compartidas de componentes documentadas con Storybook, integración de APIs REST, detección de iframes y adaptación de UI para entornos de cliente, colaboración con equipos backend y arquitectos de software.",
+        "tags": ["Storybook", "Angular", "Ionic", "SCSS", "APIs REST"],
         "demoUrl": "",
         "githubUrl": "",
         "featured": false
