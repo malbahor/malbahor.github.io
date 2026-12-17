@@ -32,12 +32,6 @@ describe('AboutComponent', () => {
     expect(compiled.textContent).toContain(translation.data().about.title);
   });
 
-  it('should render the greeting card and paragraph without repeating the hero description', () => {
-    const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.textContent).toContain(translation.data().about.greeting);
-    expect(compiled.textContent).toContain(replaceYearsPlaceholder(translation.data().about.paragraph1));
-  });
-
   it('should render skill categories', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     for (const category of translation.data().about.skillCategories) {

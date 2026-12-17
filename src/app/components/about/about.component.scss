@@ -3,55 +3,6 @@
 }
 
 /* =========================================
-   PROFESSIONAL PROFILE
-========================================= */
-
-.about-card--profile {
-  padding: 1.5rem 1.5rem 1.5rem 2.25rem;
-}
-
-.about-card__accent {
-  position: absolute;
-  z-index: 3;
-  top: 0;
-  bottom: 0;
-  left: -0.5rem;
-  width: 3px;
-
-  background: linear-gradient(180deg,
-      #22d3ee 0%,
-      #3b82f6 50%,
-      #a855f7 100%);
-
-  opacity: 0.9;
-}
-
-.profile-tag {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.4rem 0.75rem;
-
-  border: 1px solid rgba(34, 211, 238, 0.2);
-  border-radius: 0.65rem;
-
-  background: rgba(2, 6, 23, 0.65);
-  color: #a5f3fc;
-
-  transition:
-    color 200ms ease,
-    background-color 200ms ease,
-    border-color 200ms ease,
-    transform 200ms ease;
-}
-
-.profile-tag:hover {
-  color: #e0f2fe;
-  background: rgba(8, 145, 178, 0.17);
-  border-color: rgba(34, 211, 238, 0.5);
-  transform: translateY(-1px);
-}
-
-/* =========================================
    TECHNICAL EXPERTISE
 ========================================= */
 
@@ -392,10 +343,6 @@
 ========================================= */
 
 @media (min-width: 640px) {
-  .about-card--profile {
-    padding: 2rem 2rem 2rem 3rem;
-  }
-
   .about-card--education {
     padding: 2rem;
   }
@@ -415,7 +362,6 @@
 
 @media (max-width: 640px) {
 
-  .about-card--profile,
   .about-card--education,
   .skill-card {
     padding: 1.35rem;
@@ -423,10 +369,6 @@
 
   .skill-card {
     min-height: auto;
-  }
-
-  .skill-card__content {
-    min-height: 190px;
   }
 
   .skill-card__header {

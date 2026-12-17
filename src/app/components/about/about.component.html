@@ -15,30 +15,6 @@
       </p>
     </div>
 
-    <article class="interactive-card about-card--profile mb-12">
-      <div class="about-card__content space-y-4">
-
-        <div class="about-card__accent"></div>
-
-        <h3 class="text-xl sm:text-2xl font-bold text-white">
-          {{ data().about.greeting }}
-        </h3>
-
-        <p class="text-slate-300 text-sm leading-relaxed">
-          {{ resolveText(data().about.paragraph1) }}
-        </p>
-
-        <div class="pt-4 border-t border-slate-800/80 flex flex-wrap gap-2 text-xs">
-          @for (tag of data().about.tags; track tag) {
-            <span class="profile-tag">
-              {{ tag }}
-            </span>
-          }
-        </div>
-
-      </div>
-    </article>
-
     <div class="skills-grid grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-4 gap-5">
 
       @for (category of data().about.skillCategories; track category.title; let i = $index) {
@@ -94,7 +70,7 @@
             @for (cert of data().education.certifications; track cert.name) {
               <a
                 [href]="cert.file || '#'"
-                [download]="cert.file || null"
+                [download]="'manuel_alba_ng_level2_cert.pdf'"
                 rel="noopener noreferrer"
                 class="interactive-card education-item education-item--link"
               >
