@@ -1,139 +1,159 @@
 <section id="about" class="py-24 bg-slate-950 relative border-t border-slate-900">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
     <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-      <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest">{{ data().about.eyebrow }}</span>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-white">{{ data().about.title }}</h2>
-      <p class="text-slate-400 text-sm sm:text-base">{{ data().about.subtitle }}</p>
+      <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest">
+        {{ data().about.eyebrow }}
+      </span>
+
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+        {{ data().about.title }}
+      </h2>
+
+      <p class="text-slate-400 text-sm sm:text-base">
+        {{ data().about.subtitle }}
+      </p>
     </div>
 
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-      <div class="lg:col-span-12 mb-12">
-        <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-4 backdrop-blur-md group relative overflow-hidden transition-all duration-200 hover:border-cyan-500/50 hover:bg-slate-900/70 hover:-translate-y-1">
-          <div class="absolute top-0 left-0 w-1 h-full bg-cyan-500"></div>
-          <h3 class="text-xl sm:text-2xl font-bold text-white">{{ data().about.greeting }}</h3>
-          <p class="text-slate-300 text-sm leading-relaxed">{{ resolveText(data().about.paragraph1) }}</p>
-          <div class="pt-4 border-t border-slate-800/80 flex flex-wrap gap-2 text-xs">
-            @for (tag of data().about.tags; track tag) {
-              <span class="px-3 py-1.5 rounded-lg bg-slate-950 text-cyan-300 border border-cyan-500/20">{{ tag }}</span>
-            }
-          </div>
-        </div>
-      </div>
+    <article class="interactive-card about-card--profile mb-12">
+      <div class="about-card__content space-y-4">
 
-      <div class="lg:col-span-12 grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-4 gap-6">
-        @for (category of data().about.skillCategories; track category.title) {
-          <div
-            class="skill-card bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 sm:p-7 transition-all duration-200"
-            [class]="
-              isCategoryExpanded(category.title)
-                ? 'border-cyan-500/60 bg-slate-900/90 shadow-lg shadow-cyan-500/10'
-                : 'border-slate-800/80 bg-slate-900/60 hover:border-cyan-500/30 hover:bg-slate-900/70 hover:-translate-y-1'
-            "
-            (click)="toggleCategory(category.title)"
-            role="button"
-            tabindex="0"
-            (keydown.enter)="toggleCategory(category.title)"
-            (keydown.space)="toggleCategory(category.title)"
-            [attr.aria-expanded]="isCategoryExpanded(category.title)"
-            [attr.aria-label]="'Más información sobre ' + category.title"
-          >
-            <div class="flex items-center justify-between mb-4">
-              <div class="flex items-center gap-2.5">
-                <span class="w-8 h-8 shrink-0 rounded-lg bg-cyan-900/20 border border-cyan-500/20 flex items-center justify-center text-cyan-400">
-                  <span class="category-icon" [innerHTML]="getCategoryIcon(category.icon || '')"></span>
+        <div class="about-card__accent"></div>
+
+        <h3 class="text-xl sm:text-2xl font-bold text-white">
+          {{ data().about.greeting }}
+        </h3>
+
+        <p class="text-slate-300 text-sm leading-relaxed">
+          {{ resolveText(data().about.paragraph1) }}
+        </p>
+
+        <div class="pt-4 border-t border-slate-800/80 flex flex-wrap gap-2 text-xs">
+          @for (tag of data().about.tags; track tag) {
+            <span class="profile-tag">
+              {{ tag }}
+            </span>
+          }
+        </div>
+
+      </div>
+    </article>
+
+    <div class="skills-grid grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-4 gap-5">
+
+      @for (category of data().about.skillCategories; track category.title; let i = $index) {
+        <article class="interactive-card skill-card">
+
+          <div class="about-card__content skill-card__content">
+
+            <div class="skill-card__header">
+              <div class="skill-card__heading">
+
+                <span class="skill-card__number">
+                  {{ (i + 1).toString().padStart(2, '0') }}
                 </span>
-                <h4 class="text-sm font-bold text-slate-200 group-hover:text-cyan-400 transition-colors duration-200 leading-tight">
+
+                <h4 class="skill-card__title">
                   {{ category.title }}
                 </h4>
+
               </div>
-              <span class="text-xs font-medium text-cyan-400 bg-cyan-900/10 px-2 py-1 rounded">
-                {{ isCategoryExpanded(category.title) ? 'Ver menos' : 'Ver más' }}
-              </span>
+
+              <span class="skill-card__indicator" aria-hidden="true"></span>
             </div>
 
-            <ul class="space-y-1.5">
+            <div class="skill-card__skills">
               @for (skill of category.skills; track skill.name) {
-                <li
-                  class="skill-item flex items-center justify-between p-2 rounded-xl border transition-all duration-200 cursor-pointer select-none"
-                  [class]="
-                    isSkillSelected(skill.name)
-                      ? 'bg-cyan-900/20 border-cyan-500/50 text-slate-100'
-                      : 'bg-slate-950/40 border-slate-800/40 text-slate-300 hover:bg-slate-950/70 hover:border-cyan-500/20 hover:text-slate-200'
-                  "
-                  (click)="selectSkill({ name: skill.name, description: skill.description || '' })"
-                  role="button"
-                  tabindex="0"
-                  (keydown.enter)="selectSkill({ name: skill.name, description: skill.description || '' })"
-                  (keydown.space)="selectSkill({ name: skill.name, description: skill.description || '' })"
-                  [attr.aria-pressed]="isSkillSelected(skill.name)"
-                >
-                  <span class="text-sm font-medium leading-relaxed truncate">{{ skill.name }}</span>
-                  <span class="shrink-0 opacity-60 transition-opacity duration-200" [innerHTML]="getSkillIcon(skill.name)"></span>
-                </li>
+                <span class="skill-chip">
+                  {{ skill.name }}
+                </span>
               }
-            </ul>
+            </div>
 
-            @if (isCategoryExpanded(category.title)) {
-              <div class="mt-5 pt-4 border-t border-slate-800/50">
-                @if (selectedSkill()) {
-                  <div class="bg-slate-950/60 border border-slate-800/50 rounded-xl p-3 sm:p-4">
-                    <h5 class="text-xs font-bold text-cyan-400 uppercase tracking-wider mb-1.5">{{ selectedSkill()!.name }}</h5>
-                    <p class="text-xs text-slate-300 leading-relaxed">{{ selectedSkill()!.description }}</p>
-                  </div>
-                } @else {
-                  <div class="text-xs text-slate-500 text-center italic">
-                    Selecciona una competencia para ver su descripción
-                  </div>
-                }
+            <div class="skill-card__footer">
+              <span class="skill-card__line"></span>
+            </div>
+
+          </div>
+        </article>
+      }
+
+    </div>
+
+    <article class="interactive-card about-card--education mt-8">
+
+      <div class="about-card__content">
+
+        <h4 class="education-title">
+          <span>{{ data().education.title }}</span>
+        </h4>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+          <div class="education-column">
+            @for (cert of data().education.certifications; track cert.name) {
+              <a
+                [href]="cert.file || '#'"
+                [download]="cert.file || null"
+                rel="noopener noreferrer"
+                class="interactive-card education-item education-item--link"
+              >
+                <span class="education-item__symbol" aria-hidden="true">
+                  C
+                </span>
+
+                <span class="education-item__text">
+                  {{ cert.name }}
+                </span>
+
+                <span class="education-item__arrow" aria-hidden="true">
+                  ↗
+                </span>
+              </a>
+            }
+          </div>
+
+          <div class="education-column">
+            @for (degree of data().education.degrees; track degree.name) {
+              <div class="interactive-card education-item">
+
+                <span class="education-item__symbol" aria-hidden="true">
+                  E
+                </span>
+
+                <div class="education-item__details">
+                  <span class="education-item__text">
+                    {{ degree.name }}
+                  </span>
+
+                  <span class="education-item__meta">
+                    {{ degree.institution }} · {{ degree.period }}
+                  </span>
+                </div>
+
               </div>
             }
           </div>
-        }
-      </div>
-    </div>
 
-    <div class="mt-8 bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 sm:p-8 backdrop-blur-md">
-      <h4 class="text-sm font-bold text-slate-200 border-b border-slate-800 pb-3 mb-5">
-        🎓 {{ data().education.title }}
-      </h4>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="space-y-3">
-          @for (cert of data().education.certifications; track cert.name) {
-            <a
-              [href]="cert.file || '#'"
-              [download]="cert.file || null"
-              rel="noopener noreferrer"
-              class="flex items-start gap-3 p-3 rounded-xl bg-slate-950/50 border border-slate-800/50 hover:border-cyan-500/40 transition-colors"
-            >
-              <span class="text-base">🏅</span>
-              <span class="text-xs font-semibold text-slate-200">
-                {{ cert.name }}
-              </span>
-            </a>
-          }
-        </div>
-        <div class="space-y-3">
-          @for (degree of data().education.degrees; track degree.name) {
-            <div class="p-3 rounded-xl bg-slate-950/50 border border-slate-800/50">
-              <div class="flex items-start gap-3">
-                <span class="text-base">🎓</span>
-                <span class="text-xs font-semibold text-slate-200">{{ degree.name }}</span>
+          <div class="education-column">
+            @for (lang of data().education.languages; track lang.name) {
+              <div class="interactive-card education-item education-item--language">
+
+                <span class="education-item__text">
+                  {{ lang.name }}
+                </span>
+
+                <span class="education-language-level">
+                  {{ lang.level }}
+                </span>
+
               </div>
-              <div class="mt-1.5 ml-7 text-[11px] text-slate-400">{{ degree.institution }} · {{ degree.period }}</div>
-            </div>
-          }
-        </div>
-        <div class="space-y-3">
-          @for (lang of data().education.languages; track lang.name) {
-            <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/50 border border-slate-800/50">
-              <span class="text-xs font-semibold text-slate-200">{{ lang.name }}</span>
-              <span class="text-[10px] px-2 py-0.5 rounded bg-cyan-950/80 text-cyan-300 border border-cyan-500/30 font-medium">
-                {{ lang.level }}
-              </span>
-            </div>
-          }
+            }
+          </div>
+
         </div>
       </div>
-    </div>
+    </article>
+
   </div>
 </section>
