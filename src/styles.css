@@ -1,8 +1,13 @@
+
 @import "tailwindcss";
 
 @theme {
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
+
+/* =========================================
+   GLOBAL SCROLLBAR
+========================================= */
 
 html,
 body,
@@ -16,16 +21,17 @@ body,
   height: 8px;
 }
 
-::-webkit-scrollbar-track {
-  background: #0b0f19;
-}
-
+::-webkit-scrollbar-track,
 ::-webkit-scrollbar-corner {
   background: #0b0f19;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, rgba(34, 211, 238, 0.55), rgba(59, 130, 246, 0.55));
+  background: linear-gradient(
+    180deg,
+    rgba(34, 211, 238, 0.55),
+    rgba(59, 130, 246, 0.55)
+  );
   border-radius: 9999px;
   transition: background 0.3s ease;
 }
@@ -33,4 +39,164 @@ body,
 ::-webkit-scrollbar-thumb:hover {
   background: linear-gradient(180deg, #06b6d4, #3b82f6);
   box-shadow: 0 0 8px rgba(59, 130, 246, 0.6);
+}
+
+/* =========================================
+   GLOBAL INTERACTIVE CARD SYSTEM
+========================================= */
+
+.interactive-card {
+  --card-border: rgba(71, 85, 105, 0.42);
+
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  overflow: hidden;
+
+  border: 1px solid var(--card-border);
+  border-radius: 1rem;
+
+  background:
+    radial-gradient(
+      circle at 10% 0%,
+      rgba(30, 41, 59, 0.55),
+      transparent 55%
+    ),
+    linear-gradient(
+      145deg,
+      rgba(15, 23, 42, 0.96),
+      rgba(2, 6, 23, 0.96)
+    );
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+
+  transition:
+    transform 280ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 280ms ease,
+    background 280ms ease,
+    box-shadow 280ms ease;
+}
+
+.interactive-card::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  inset: -1px;
+  pointer-events: none;
+  opacity: 0;
+
+  background:
+    radial-gradient(
+      circle at 10% 0%,
+      rgba(34, 211, 238, 0.15),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 100% 100%,
+      rgba(168, 85, 247, 0.13),
+      transparent 45%
+    );
+
+  transition: opacity 350ms ease;
+}
+
+.interactive-card::after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+
+  background: linear-gradient(
+    135deg,
+    rgba(34, 211, 238, 0.8),
+    rgba(59, 130, 246, 0.4) 50%,
+    rgba(168, 85, 247, 0.75)
+  );
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+
+  transition: opacity 300ms ease;
+}
+
+.interactive-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (hover: hover) {
+  .interactive-card:hover {
+    border-color: rgba(59, 130, 246, 0.45);
+    transform: translateY(-3px);
+
+    box-shadow:
+      0 14px 34px rgba(0, 0, 0, 0.2),
+      0 0 22px rgba(59, 130, 246, 0.08),
+      0 0 30px rgba(168, 85, 247, 0.05);
+  }
+
+  .interactive-card:hover::before,
+  .interactive-card:hover::after {
+    opacity: 1;
+  }
+}
+
+.interactive-card:active {
+  transform: translateY(-2px) scale(0.99);
+}
+
+.interactive-card:active::before {
+  opacity: 1;
+
+  background: radial-gradient(
+    circle at center,
+    rgba(168, 85, 247, 0.32) 0%,
+    rgba(59, 130, 246, 0.2) 28%,
+    rgba(34, 211, 238, 0.08) 48%,
+    transparent 72%
+  );
+
+  animation: interactive-card-flash 550ms ease-out;
+}
+
+@keyframes interactive-card-flash {
+  0% {
+    opacity: 0;
+    transform: scale(0.65);
+  }
+
+  35% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .interactive-card,
+  .interactive-card::before,
+  .interactive-card::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .interactive-card:hover,
+  .interactive-card:active {
+    transform: none !important;
+  }
+
+  .interactive-card:active::before {
+    animation: none !important;
+  }
 }

@@ -1,3 +1,4 @@
+
 import { Component } from '@angular/core';
 import { useTranslation } from '../../services/translation.service';
 import { replaceYearsPlaceholder } from '../../core/data/cv-data';
@@ -12,4 +13,3 @@ export class AboutComponent {
   readonly data = useTranslation().data;
   readonly resolveText = replaceYearsPlaceholder;
 }
-

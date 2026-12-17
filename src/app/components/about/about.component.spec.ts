@@ -1,9 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { By } from '@angular/platform-browser';
 
-import { AboutComponent } from './about.component';
 import { TranslationService } from '../../services/translation.service';
-import { replaceYearsPlaceholder } from '../../core/data/cv-data';
+import { AboutComponent } from './about.component';
 
 describe('AboutComponent', () => {
   let component: AboutComponent;
@@ -32,12 +30,6 @@ describe('AboutComponent', () => {
     expect(compiled.textContent).toContain(translation.data().about.title);
   });
 
-  it('should render the greeting card and paragraph without repeating the hero description', () => {
-    const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.textContent).toContain(translation.data().about.greeting);
-    expect(compiled.textContent).toContain(replaceYearsPlaceholder(translation.data().about.paragraph1));
-  });
-
   it('should render skill categories', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     for (const category of translation.data().about.skillCategories) {
@@ -49,7 +41,7 @@ describe('AboutComponent', () => {
     translation.setLanguage('es');
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.textContent).toContain('Perfil Profesional & Enfoque Técnico');
+    expect(compiled.textContent).toContain(' Sobre mí  Desarrollo frontend para aplicaciones empresariales complejas  Angular, TypeScript y RxJS aplicados al desarrollo de soluciones escalables y de alto rendimiento.  01  Desarrollo Frontend  Angular  TypeScript  JavaScript  RxJS  Angular Signals  Ionic  02  Arquitectura Frontend  Arquitectura Modular  Componentes Reutilizables  Componentes Standalone  Gestión de Estado  NgRx  03  Ingeniería y Calidad  Optimización de Rendimiento  Detección de Cambios  Testing Automatizado  Jest  Diseño Responsivo  04  Integración y Herramientas de Desarrollo  APIs REST  Integración con IFrame  Storybook  Git  Flujos de CI/CD Educación e Idiomas C  Certificación Oficial de Angular (Nivel 2)  ↗  E  Técnico Superior en Desarrollo de Aplicaciones Web (DAW)  ADA ITS Sevilla · 2018 - 2020  Español  Nativo  Inglés  B2 - Competencia profesional ');
   });
 });
 

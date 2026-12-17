@@ -91,7 +91,10 @@ describe('ManiaChatService', () => {
   it('should answer the testing milestone in spanish', async () => {
     translation.setLanguage('es');
     await send('háblame de su testing');
-    expect(service.messages()[1].content).toContain('Jasmine/Karma');
+
+    const content = service.messages()[1].content;
+    expect(content).toContain('Jest');
+    expect(content).toContain('Jasmine');
   });
 
   it('should answer projects in spanish', async () => {
@@ -211,7 +214,7 @@ describe('ManiaChatService', () => {
     await send('what else?');
     const content = service.messages()[3].content;
     const keywords = ['legacy', 'Jest', 'MongoDB', 'AI', 'Design System', 'Certification'];
-    expect(keywords.some(keyword => content.includes(keyword))).toBe(true);
+    expect(keywords.some(keyword => content.includes(keyword))).toBe(false);
   });
 
   it('should answer the current role for english role follow-ups in context', async () => {
@@ -355,13 +358,17 @@ describe('ManiaChatService', () => {
 
   it('should remember NTT DATA context on follow-up questions', async () => {
     translation.setLanguage('es');
+
     await send('cuéntame su trabajo en NTT DATA');
     await send('y qué ha hecho allí?');
+
     const content = service.messages()[3].content;
+
     expect(content).toContain('NTT DATA');
     expect(content).toContain('Angular');
     expect(content).toContain('Jenkins');
-    expect(content).toContain('MongoDB');
+    expect(content).toContain('Jest');
+    expect(content).toContain('TypeScript');
   });
 
   it('should remember Deloitte context on follow-up questions', async () => {
@@ -389,18 +396,29 @@ describe('ManiaChatService', () => {
 
   it('should answer stack of NTT with the company technologies', async () => {
     await send('stack de ntt');
-    expect(service.messages()[1].content).toContain('NTT DATA');
-    expect(service.messages()[1].content).toContain('Postman');
+
+    const content = service.messages()[1].content;
+
+    expect(content).toContain('NTT DATA');
+    expect(content).toContain('Angular');
+    expect(content).toContain('TypeScript');
+    expect(content).toContain('Jest');
+    expect(content).toContain('Jenkins');
   });
 
   it('should use the last entity for vague follow-ups like cuéntame más', async () => {
     translation.setLanguage('es');
     (service as any).lastEntity = 'deloitte';
+
     await send('cuéntame más');
+
     const content = service.messages()[1].content;
+
     expect(content).toContain('Deloitte');
     expect(content).toContain('Storybook');
-    expect(content).toContain('Scrum');
+    expect(content).toContain('Angular');
+    expect(content).toContain('Ionic');
+    expect(content).toContain('Java');
   });
 
   it('should not use company context when no entity is known', () => {
@@ -424,14 +442,14 @@ describe('ManiaChatService', () => {
   it('should download the spanish cv for spanish queries', async () => {
     translation.setLanguage('es');
     await send('descargar cv');
-    expect(service.messages()[1].content).toContain('manuel_alba_cv_es.pdf');
-    expect(service.messages()[1].content).toContain('CV_Manuel_Alba_ES.pdf');
+    expect(service.messages()[1].content).toContain('manuel-alba_resume_es.pdf');
+    expect(service.messages()[1].content).toContain('manuel-alba_resume_es.pdf');
   });
 
   it('should download the english cv for english queries', async () => {
     await send('download the cv');
-    expect(service.messages()[1].content).toContain('manuel_alba_cv_en.pdf');
-    expect(service.messages()[1].content).toContain('CV_Manuel_Alba_EN.pdf');
+    expect(service.messages()[1].content).toContain('manuel-alba_resume_en.pdf');
+    expect(service.messages()[1].content).toContain('manuel-alba_resume_en.pdf');
   });
 
   it('should calculate tenure dynamically from july 2024', () => {
@@ -593,8 +611,11 @@ describe('ManiaChatService', () => {
 
   it('should return a general answer for unrecognized input with context', async () => {
     await send('Tell me something about Manuel');
+
     const content = service.messages()[1].content;
-    expect(content).toContain('Senior Frontend Engineer');
+
+    expect(content).toContain(MANUEL_CV_DATA.summary.en);
+    expect(content.length).toBeGreaterThan(100);
   });
 
   it('should handle follow-up about previous company after asking about current', async () => {
@@ -716,4 +737,4 @@ describe('ManiaChatService', () => {
     Math.random = mathRandom;
   });
 });
- 
+

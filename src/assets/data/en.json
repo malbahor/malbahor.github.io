@@ -1,3 +1,4 @@
+
 {
   "profile": {
     "name": "Manuel Alba Hornillo",
@@ -6,20 +7,20 @@
     "email": "mahx007@gmail.com",
     "phone": "+34 662 919 002",
     "linkedin": "https://linkedin.com/in/manuel-alba-hornillo",
-    "summary": "Senior Frontend Engineer focused on scalable web architecture for demanding sectors such as finance and insurance. Specialized in Angular, TypeScript and RxJS, integrating Artificial Intelligence tools to accelerate development, optimize code quality and build robust interfaces."
+    "summary": "Over six years of experience developing and evolving enterprise web applications across the financial services, public sector, and transportation industries. Specialized in Angular and TypeScript, with experience in modular frontend architecture, REST API integration, application modernization, automated testing, and performance optimization. I work with a high degree of technical autonomy in complex environments, collaborating closely with software architects, backend teams, and clients. I also integrate AI tools, particularly Claude Code, into my daily development workflow to analyze code, solve problems, and tackle complex refactoring tasks, while maintaining technical review and validation of all results."
   },
   "education": {
     "title": "Education & Languages",
-    "certifications": [{ "name": "Official Angular Certification (Level 2)", "url": "https://interstate21.com/certificate/?code=5E09LYX" }],
-    "degrees": [{ "name": "Higher Degree in Web Application Development", "institution": "ADA ITS Seville", "period": "2018 - 2020" }],
+    "certifications": [{ "name": "Official Angular Certification (Level 2)", "file": "assets/docs/Manuel_Alba_Hornillo_Angular_Level_2_Certification.pdf" }],
+    "degrees": [{ "name": "Higher Technician Diploma in Web Application Development (DAW)", "institution": "ADA ITS Sevilla", "period": "2018 - 2020" }],
     "languages": [
       { "name": "Spanish", "level": "Native" },
-      { "name": "English", "level": "B2 - Professional proficiency" }
+      { "name": "English", "level": "B2 - Professional Working Proficiency" }
     ]
   },
   "navbar": {
     "brandTagline": "Senior Frontend Engineer",
-    "cta": "Contact",
+    "cta": "Get in Touch",
     "toggleAria": "Open navigation menu",
     "closeAria": "Close navigation menu",
     "navItems": [
@@ -36,73 +37,83 @@
     "titleLine1": "Manuel Alba Hornillo,",
     "titleHighlight": "Senior Frontend",
     "titleLine2": "Engineer.",
-    "description": "Senior Frontend Engineer focused on scalable web architecture for demanding sectors such as finance and insurance. Specialized in Angular, TypeScript and RxJS, integrating Artificial Intelligence tools to accelerate development, optimize code quality and build robust interfaces.",
+    "description": "Over six years of experience developing enterprise web applications across the financial services, public sector, and transportation industries. Specialized in Angular and TypeScript, with experience in application modernization, modular frontend architecture, automated testing, and performance optimization. I work independently on complex projects, collaborating with software architects, backend teams, and clients. I also use AI tools, particularly Claude Code, to streamline code analysis, problem-solving, and refactoring, always ensuring technical review and validation.",
     "ctaProjects": "View Projects",
-    "ctaContact": "Contact Me",
-    "techLabel": "Tech Core:",
+    "ctaContact": "Get in Touch",
+    "techLabel": "Tech Stack:",
     "techBadges": ["Angular", "TypeScript", "RxJS"],
-    "resumeCta": "Download Resume / CV",
+    "resumeCta": "Download CV / Resume",
     "usRemoteBadge": "Open to US Remote | CET / EST-PST Overlap",
     "resumeModal": {
       "title": "Download Resume",
-      "subtitle": "Choose the version that fits your region:",
+      "subtitle": "Choose the version that best suits your region:",
       "enOption": "English Resume (US / Global)",
-      "esOption": "Curriculum en Español",
+      "esOption": "Spanish CV",
       "closeAria": "Close dialog"
     },
     "stats": [
       { "label": "Years of Experience", "value": "{years}+" },
       { "label": "Current Company", "value": "NTT DATA" },
-      { "label": "Sectors", "value": "Finance & Insurance" },
-      { "label": "Based in", "value": "Seville, ES" }
+      { "label": "Industries", "value": "Finance & Accounting" },
+      { "label": "Location", "value": "Seville, ES" }
     ]
   },
   "about": {
     "eyebrow": "About Me",
-    "title": "Scalable frontend architecture for demanding sectors",
-    "subtitle": "Angular, TypeScript and RxJS applied to finance and insurance, boosted with AI-driven development",
-    "greeting": "Professional Profile & Technical Approach",
-    "paragraph1": "{years}+ years building critical web applications for highly regulated industries like banking and insurance. I specialize in scalable modular architectures, performance optimization, and clean code standards. Passionate about leveraging AI tooling in development workflows to boost efficiency and deliver robust enterprise software on tight deadlines.",
-    "tags": ["#Angular", "#TypeScript", "#RxJS", "#CleanArchitecture"],
+    "title": "Frontend Engineering for Complex Enterprise Applications",
+    "subtitle": "Angular, TypeScript, and RxJS applied to scalable, high-performance solutions.",
     "skillCategories": [
       {
-        "title": "Frontend",
+        "title": "Frontend Development",
+        "icon": "code",
         "skills": [
-          { "name": "Angular", "level": "Expert", "icon": "🅰️" },
-          { "name": "TypeScript", "level": "Expert", "icon": "🔷" },
-          { "name": "HTML5 & CSS/SCSS", "level": "Expert", "icon": "🎨" },
-          { "name": "RxJS", "level": "Advanced", "icon": "🔁" },
-          { "name": "Tailwind CSS", "level": "Advanced", "icon": "🌊" },
-          { "name": "JavaScript", "level": "Expert", "icon": "🟨" },
-          { "name": "Ionic", "level": "Advanced", "icon": "📱" },
-          { "name": "Storybook", "level": "Advanced", "icon": "📚" }
+          { "name": "Angular", "description": "Primary frontend framework used to build and maintain enterprise financial accounting and treasury applications. Experience migrating two production applications to Angular 22." },
+          { "name": "TypeScript", "description": "Primary frontend development language, used to build strongly typed, maintainable, and scalable applications." },
+          { "name": "JavaScript", "description": "Core web development language used alongside TypeScript to implement frontend functionality and user interactions." },
+          { "name": "RxJS", "description": "Reactive programming library used to manage asynchronous data streams, events, and operations in Angular applications." },
+          { "name": "Angular Signals", "description": "Angular reactivity system used for state management and efficient UI updates." },
+          { "name": "Ionic", "description": "Framework for building hybrid mobile applications and mobile experiences using web technologies." }
         ]
       },
       {
-        "title": "Testing & DevOps",
+        "title": "Frontend Architecture",
+        "icon": "layers",
         "skills": [
-          { "name": "Git & Bitbucket", "level": "Expert", "icon": "🔀" },
-          { "name": "Jest", "level": "Advanced", "icon": "🧪" },
-          { "name": "Jenkins & CI/CD", "level": "Advanced", "icon": "🚀" },
-          { "name": "Azure DevOps", "level": "Intermediate", "icon": "☁️" },
-          { "name": "Jasmine & Karma", "level": "Advanced", "icon": "⚙️" }
+          { "name": "Modular Architecture", "description": "Structuring frontend applications into modular architectures to improve maintainability, scalability, and long-term evolution." },
+          { "name": "Reusable Components", "description": "Development and maintenance of shared UI components documented with Storybook and used across multiple applications." },
+          { "name": "Standalone Components", "description": "Using Angular's standalone architecture to simplify component organization and composition." },
+          { "name": "State Management", "description": "Managing frontend application state using tools and patterns from the Angular ecosystem." },
+          { "name": "NgRx", "description": "Angular ecosystem library for managing application state through reactive patterns." }
         ]
       },
       {
-        "title": "Backend & DB",
+        "title": "Engineering & Quality",
+        "icon": "shield-check",
         "skills": [
-          { "name": "REST APIs & Postman", "level": "Advanced", "icon": "🔌" },
-          { "name": "Java", "level": "Intermediate", "icon": "☕" },
-          { "name": "MySQL", "level": "Intermediate", "icon": "🐬" },
-          { "name": "MongoDB", "level": "Intermediate", "icon": "🍃" }
+          { "name": "Performance Optimization", "description": "Rendering optimization, large-scale data processing, and improvements to Excel export operations." },
+          { "name": "Change Detection", "description": "Using ChangeDetectionStrategy.OnPush and other optimization techniques to improve Angular application performance." },
+          { "name": "Automated Testing", "description": "Experience migrating test suites from Jasmine to Jest, including configuration, unit tests, mocks, and spies." },
+          { "name": "Jest", "description": "Testing framework used to develop and maintain unit tests for JavaScript and Angular applications." },
+          { "name": "Responsive Design", "description": "Building interfaces that adapt to different devices, screen sizes, and resolutions." }
+        ]
+      },
+      {
+        "title": "Integration & Development Tools",
+        "icon": "link",
+        "skills": [
+          { "name": "REST APIs", "description": "Integrating frontend applications with backend services through REST APIs." },
+          { "name": "IFrame Integration", "description": "Detecting the execution context and adapting the UI for applications embedded in client iframes." },
+          { "name": "Storybook", "description": "Developing, documenting, and showcasing reusable UI components in isolation." },
+          { "name": "Git", "description": "Version control and collaborative software development using Git and platforms such as Bitbucket." },
+          { "name": "CI/CD Workflows", "description": "Using Jenkins to work with CI/CD pipelines and software integration and delivery processes." }
         ]
       }
     ]
   },
   "experience": {
-    "eyebrow": "Career",
-    "title": "Work Experience",
-    "subtitle": "{years}+ years delivering frontend solutions in enterprise environments",
+    "eyebrow": "Career Path",
+    "title": "Professional Experience",
+    "subtitle": "Over {years} years delivering frontend solutions in enterprise environments",
     "currentBadge": "Current",
     "experiences": [
       {
@@ -112,15 +123,17 @@
         "period": "07/2024 - Present",
         "location": "Seville, Spain",
         "isCurrent": true,
-        "description": "Frontend architecture leadership with Angular 18 on enterprise financial applications, defining design patterns, best practices and technical guidance for the frontend team.",
+        "description": "Develop and maintain enterprise financial accounting and treasury applications using Angular and TypeScript. I am the sole frontend developer on my current project, with technical autonomy over frontend implementation and direct coordination with the software architect, backend team, and client.",
         "achievements": [
-          "Technical leadership of the frontend architecture with Angular 18 on enterprise financial applications.",
-          "Definition of design patterns, best practices and technical guidance for the frontend team.",
-          "Coordination of functional and technical requirements with backend teams and the client.",
-          "Automation of deployments and CI/CD pipelines with Jenkins.",
-          "Unit test coverage with Jest and validation and integration of complex REST APIs with Postman and MongoDB."
+          "Migrated two production applications from Angular 18 and Angular 19 to Angular 22, preserving their existing functionality throughout the modernization process.",
+          "Updated dependencies and libraries, resolved compatibility issues, and adapted components, forms, Angular Signals, and change detection mechanisms.",
+          "Migrated existing test suites from Jasmine to Jest, including installation, configuration, and adaptation of unit tests, mocks, and spies.",
+          "Implemented progressive loading and incremental rendering mechanisms to optimize applications handling datasets containing millions of records, using ChangeDetectionStrategy.OnPush and other performance optimization techniques.",
+          "Optimized Excel export processes to improve performance.",
+          "Implemented iframe execution-context detection and UI adaptation, including hiding the application's own navigation when embedded within the client's environment.",
+          "Worked with technical autonomy as the sole frontend developer on the project, contributing to frontend implementation decisions and coordinating with the teams involved."
         ],
-        "technologies": ["Angular", "TypeScript", "RxJS", "Jenkins", "Jest", "Postman", "MongoDB"]
+        "technologies": ["Angular", "TypeScript", "RxJS", "Angular Signals", "Jenkins", "Jest", "REST APIs"]
       },
       {
         "id": "deloitte",
@@ -129,50 +142,73 @@
         "period": "09/2020 - 06/2024",
         "location": "Seville, Spain",
         "isCurrent": false,
-        "description": "Development and optimization of responsive web interfaces with Angular and Ionic for Public Administration, Finance and Transport, plus a centralized reusable UI component library documented with Storybook.",
+        "description": "Started my career at Deloitte as an intern in September 2020, progressing to Junior Developer in January 2021 and subsequently to Frontend Developer. During this period, I worked on developing and maintaining web applications using Angular, TypeScript, Ionic, JavaScript, HTML5, CSS3, and SCSS. I contributed to modular frontend architectures, reusable component development, and the evolution of a shared UI component library documented with Storybook. I also worked on REST API integrations and collaborated with multidisciplinary teams following Agile methodologies.",
         "achievements": [
-          "Development and optimization of responsive web interfaces with Angular and Ionic for Public Administration, Finance and Transport.",
-          "Design, development and maintenance of a centralized reusable UI component library documented with Storybook.",
-          "Active participation in agile environments (Scrum), translating UI designs into functional code.",
-          "Full-stack support with Java and MySQL for backend feature development on improvement teams."
+          "Developed and maintained web applications using Angular, TypeScript, Ionic, JavaScript, HTML5, CSS3, and SCSS.",
+          "Implemented modular frontend structures, prioritizing code reuse and application maintainability.",
+          "Developed and maintained a shared UI component library, documented with Storybook and used across different applications.",
+          "Built responsive interfaces adapted to different devices and screen resolutions.",
+          "Integrated frontend applications with backend services through REST APIs.",
+          "Collaborated with backend teams integrating applications with services developed using Java and MySQL.",
+          "Contributed to multidisciplinary teams and development cycles following Agile methodologies."
         ],
-        "technologies": ["Angular", "Ionic", "Storybook", "SCSS", "Scrum", "Java", "MySQL"]
+        "technologies": ["Angular", "Ionic", "Storybook", "SCSS", "Java", "MySQL", "REST APIs"]
       }
     ]
   },
   "projects": {
     "eyebrow": "Portfolio",
-    "title": "Professional Work Areas",
-    "subtitle": "Real areas of work developed throughout my career in enterprise environments",
+    "title": "Professional Areas of Work",
+    "subtitle": "Experience applied to frontend projects and solutions in enterprise environments",
     "featuredLabel": "★ Featured",
-    "projectTypeLabel": "Enterprise Project / Internal",
+    "projectTypeLabel": "Enterprise / Internal Project",
     "projects": [
       {
-        "id": "financial-architecture",
-        "title": "Enterprise Financial App Architecture",
+        "id": "enterprise-financial-apps",
+        "title": "Enterprise Financial Applications",
         "category": "NTT DATA",
-        "description": "Frontend architecture for enterprise financial applications: scalable module design, complex REST API integration backed by MongoDB, CI/CD with Jenkins and unit testing with Jest.",
-        "tags": ["Angular", "TypeScript", "RxJS", "Jenkins", "Jest"],
+        "description": "Development and maintenance of financial accounting and treasury applications featuring complex business workflows, large data tables, filtering, forms, and dashboards built with Angular and TypeScript.",
+        "tags": ["Angular", "TypeScript", "RxJS", "REST APIs"],
         "demoUrl": "",
         "githubUrl": "",
         "featured": true
       },
       {
-        "id": "design-system-storybook",
-        "title": "Design System & Storybook UI Library",
-        "category": "Deloitte",
-        "description": "Centralized library of reusable UI components documented with Storybook, applied to responsive web and mobile products with Angular and Ionic.",
-        "tags": ["Angular", "Ionic", "Storybook", "SCSS", "Tailwind"],
+        "id": "angular-modernization",
+        "title": "Angular Application Modernization",
+        "category": "NTT DATA",
+        "description": "Migration of two production applications from Angular 18 and Angular 19 to Angular 22. This work included dependency updates, compatibility fixes, and adaptations to components, forms, Signals, and rendering mechanisms.",
+        "tags": ["Angular", "Angular Signals", "TypeScript", "Jest"],
         "demoUrl": "",
         "githubUrl": "",
         "featured": true
       },
       {
-        "id": "public-sector-transport",
-        "title": "Public Sector & Transport Web Solutions",
-        "category": "Deloitte",
-        "description": "Development, optimization and refactoring of responsive web interfaces for Public Administration and Transport, with full-stack support in Java, MySQL and REST APIs.",
-        "tags": ["Angular", "REST APIs", "Java", "MySQL"],
+        "id": "frontend-performance",
+        "title": "Frontend Performance Optimization",
+        "category": "NTT DATA",
+        "description": "Performance improvements in applications handling millions of records through progressive loading, incremental rendering, ChangeDetectionStrategy.OnPush, and optimized Excel export processes.",
+        "tags": ["Angular", "Performance", "RxJS", "TypeScript"],
+        "demoUrl": "",
+        "githubUrl": "",
+        "featured": false
+      },
+      {
+        "id": "testing-and-ai",
+        "title": "Automated Testing & AI-Assisted Development",
+        "category": "Cross-Project",
+        "description": "Migration of test suites from Jasmine to Jest, including unit tests, mocks, and spies. Use of AI tools such as Claude Code, Gemini, and ChatGPT to support code analysis, debugging, refactoring, and multi-file development, always maintaining technical review and validation.",
+        "tags": ["Jest", "Jasmine", "Claude Code", "AI", "Testing"],
+        "demoUrl": "",
+        "githubUrl": "",
+        "featured": false
+      },
+      {
+        "id": "ui-components-integration",
+        "title": "Reusable UI Components & Frontend Integration",
+        "category": "Deloitte / NTT DATA",
+        "description": "Experience developing and maintaining shared component libraries documented with Storybook, integrating REST APIs, and adapting interfaces for applications embedded in iframes. Collaboration with software architects and backend teams.",
+        "tags": ["Storybook", "Angular", "Ionic", "SCSS", "REST APIs"],
         "demoUrl": "",
         "githubUrl": "",
         "featured": false
@@ -181,14 +217,14 @@
   },
   "contact": {
     "eyebrow": "Contact",
-    "title": "Let's talk about your next project",
-    "subtitle": "Open to new opportunities in frontend architecture and Angular development",
+    "title": "Let's Talk About Your Next Project",
+    "subtitle": "Open to new opportunities in frontend engineering and Angular development",
     "infoTitle": "Contact Information",
-    "infoIntro": "You can reach me through any of these channels:",
+    "infoIntro": "You can reach me through any of the following channels:",
     "location": "Seville, Spain",
-    "formTitle": "Send me a message",
-    "successMsg": "Message sent successfully! I will get back to you soon.",
-    "errorMsg": "Something went wrong while sending the message. Please try again.",
+    "formTitle": "Send Me a Message",
+    "successMsg": "Message sent successfully! I'll get back to you as soon as possible.",
+    "errorMsg": "Your message could not be sent. Please try again.",
     "sendingLabel": "Sending...",
     "nameRequired": "Name is required",
     "emailRequired": "Email is required",
@@ -214,13 +250,13 @@
     "fabAria": "Open ManIA assistant",
     "closeAria": "Close ManIA assistant",
     "widgetTitle": "ManIA",
-    "widgetSubtitle": "Professional career assistant",
-    "greeting": "Hi! I am ManIA, the virtual assistant of Manuel Alba. I can tell you about his professional experience, technical stack and engineering background. How can I help you?",
+    "widgetSubtitle": "Professional Career Assistant",
+    "greeting": "Hi! I'm ManIA, Manuel Alba's virtual assistant. I can help you learn about his professional experience, technical skills, projects, and education. What would you like to know?",
     "messagePlaceholder": "Ask about Manuel's experience...",
     "sendAria": "Send message",
     "sendLabel": "Send",
     "loadingLabel": "ManIA is thinking...",
-    "unexpectedError": "I could not process your request. Please try again.",
-    "introduction": "I am ManIA, Manuel Alba's professional career assistant. Ask me about his experience, technical stack, education and engineering achievements."
+    "unexpectedError": "I couldn't process your request. Please try again.",
+    "introduction": "I'm ManIA, Manuel Alba's professional career assistant. You can ask me about his experience, technologies, projects, education, and frontend engineering background."
   }
 }

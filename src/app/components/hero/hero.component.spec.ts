@@ -72,8 +72,8 @@ describe('HeroComponent', () => {
     fixture.detectChanges();
     const links = fixture.debugElement.queryAll(By.css('a[download]'));
     expect(links.length).toBe(2);
-    expect(links[0].nativeElement.getAttribute('href')).toBe('assets/docs/manuel_alba_cv_en.pdf');
-    expect(links[1].nativeElement.getAttribute('href')).toBe('assets/docs/manuel_alba_cv_es.pdf');
+    expect(links[0].nativeElement.getAttribute('href')).toBe('assets/docs/manuel-alba_resume_en.pdf');
+    expect(links[1].nativeElement.getAttribute('href')).toBe('assets/docs/manuel-alba_resume_es.pdf');
   });
 });
 
